@@ -36,7 +36,7 @@ if st.button("Click me"):  # A button that runs code when clicked
     
 if st.checkbox("Show/Hide"):  # Checkbox to toggle something on/off
     st.write("Visible content")  # Displays this text only if the box is checked
-
+# Displays Section 3
 st.header("Section 3")
 
 # Create two side-by-side columns
